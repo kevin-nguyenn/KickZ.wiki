@@ -1,6 +1,6 @@
-##Database Schema
+# Database Schema
 
-#Users
+## Users
 
 | Column Name        | Data Type     | details  |
 | -------------------|:-------------:| --------:|
@@ -12,7 +12,7 @@
 | created_at         | datetime      | not null |
 | updated_at         | datetime      | not null |
 
-#Items
+## Items
 
 | Column Name        | Data Type     | details  |
 | -------------------|:-------------:| --------:|
@@ -22,7 +22,8 @@
 | created_at         | datetime      | not null |
 | updated_at         | datetime      | not null |
 
-#transactions
+## transactions
+
 | Column Name        | Data Type     | details  |
 | -------------------|:-------------:| --------:|
 | id                 | integer       | not null, primary key    |
@@ -32,7 +33,8 @@
 | created_at         | datetime      | not null |
 | updated_at         | datetime      | not null |
 
-#watchlist
+## watchlist
+
 | Column Name        | Data Type     | details  |
 | -------------------|:-------------:| --------:|
 | id                 | integer       | not null, primary key    |
@@ -41,7 +43,7 @@
 | created_at         | datetime      | not null |
 | updated_at         | datetime      | not null |
 
-#followers
+## followers
 
 | Column Name        | Data Type     | details  |
 | -------------------|:-------------:| --------:|
