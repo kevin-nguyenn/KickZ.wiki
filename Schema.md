@@ -22,7 +22,7 @@
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
 
-## `transactions`
+## `Transactions`
 
 | Column Name          | Data Type     | Details  |
 | ---------------------|:--------------| :--------|
@@ -33,7 +33,7 @@
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
 
-## `watchlist`
+## `Watchlist`
 
 | Column Name          | Data Type     | Details  |
 | ---------------------|:--------------| :--------|
@@ -43,7 +43,7 @@
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
 
-## `followers`
+## `Followers`
 
 | Column Name          | Data Type     | Details  |
 | ---------------------|:--------------| :--------|
