@@ -19,6 +19,8 @@
   * Shows all relevant shoes 
 * `GET /api/shoes/:ticker`
   * Shows a shoes page
+* `GET /api/shoes/search`
+  * Shows shoes of search result
 ### `transactions`
 * `GET /api/transaction`
   * Shows all current user's transactions
