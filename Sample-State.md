@@ -5,7 +5,7 @@
     1: {id: 1, username: guest_demo},
     2: {id: 2, username: paxy}
   },
-  Items: {
+  Shoes: {
     3: {id: 3, 
         name: Nike Air Presto Off-White Black, 
         ticker: NK-APOWBK18},
@@ -19,10 +19,10 @@
   Watchist: {
     6: {id: 6,
         user_id: 2,
-        item_id: 3},
+        shoe_id: 3},
     7: {id: 7,
         user_id: 2,
-        item_id: 4}
+        shoe_id: 4}
   },
   errors: {
     login: ["Incorrect username/password combination"]
