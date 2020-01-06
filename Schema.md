@@ -12,7 +12,7 @@
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
 
-## `Items`
+## `Shoes`
 
 | Column Name          | Data Type     | Details  |
 | ---------------------|:--------------| :--------|
@@ -28,7 +28,7 @@
 | ---------------------|:--------------| :--------|
 | `id`                 | integer       | not null, primary key    |
 | `user_id`            | integer       | not null, indexed, foreign key|
-| `item_id`            | integer       | not null, indexed, foreign key|
+| `shoe_id`            | integer       | not null, indexed, foreign key|
 | `price`              | float         | not null |
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
@@ -39,7 +39,7 @@
 | ---------------------|:--------------| :--------|
 | `id`                 | integer       | not null, primary key    |
 | `user_id`            | integer       | not null, indexed, foreign key|
-| `item_id`            | integer       | not null, indexed, foreign key|
+| `shoe_id`            | integer       | not null, indexed, foreign key|
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
 
@@ -49,6 +49,6 @@
 | ---------------------|:--------------| :--------|
 | `id`                 | integer       | not null, primary key    |
 | `follower_id`        | integer       | not null, indexed, foreign key|
-| `item_followed_id`   | integer       | not null, indexed, foreign key|
+| `shoe_followed_id`   | integer       | not null, indexed, foreign key|
 | `created_at`         | datetime      | not null |
 | `updated_at`         | datetime      | not null |
