@@ -30,3 +30,10 @@
   * Edits a transaction
 * `DELETE /api/tranactions/:id`
   * Removes a transaction
+### `watchlist`
+* `GET /api/watchlists`
+  * Shows all items on user's watchlist
+* `POST /api/watchlists`
+  * Adds item to watchlist
+* `DELETE /api/watchlists/:id`
+  * Removes item from watchlist
