@@ -9,7 +9,6 @@
   * Shows a users profile page
 * `POST /api/users`
   * Sign Up
-* `PATCH /api/users/:id`
 ### `session`
 * `POST /api/session`
   * Sign In
@@ -18,11 +17,16 @@
 ### `items`
 * `GET /api/items`
   * Shows all relevant items 
-* `GET /api/items/:id`
+* `GET /api/items/:ticker`
   * Shows a items page
-* `POST /api/items/:id`
-  * Creates an item
-* `PATCH /api/items/:id`
-  * Updates an item
-* `DELETE /api/items/:id`
-  * Removes an item
+### `transactions`
+* `GET /api/transaction`
+  * Shows all current user's transactions
+* `GET /api/transactions/:id`
+  * Shows a specific transaction page
+* `POST /api/transactions`
+  * Adds a transaction
+* `PATCH /api/tranactions/:id`
+  * Edits a transaction
+* `DELETE /api/tranactions/:id`
+  * Removes a transaction
