@@ -14,11 +14,11 @@
   * Sign In
 * `DELETE /api/session/:id`
   * Sign Out
-### `items`
-* `GET /api/items`
-  * Shows all relevant items 
-* `GET /api/items/:ticker`
-  * Shows a items page
+### `shoes`
+* `GET /api/shoes`
+  * Shows all relevant shoes 
+* `GET /api/shoes/:ticker`
+  * Shows a shoes page
 ### `transactions`
 * `GET /api/transaction`
   * Shows all current user's transactions
@@ -32,8 +32,8 @@
   * Removes a transaction
 ### `watchlist`
 * `GET /api/watchlists`
-  * Shows all items on user's watchlist
+  * Shows all shoes on user's watchlist
 * `POST /api/watchlists`
-  * Adds item to watchlist
+  * Adds a shoe to watchlist
 * `DELETE /api/watchlists/:id`
-  * Removes item from watchlist
+  * Removes a shoe from watchlist
