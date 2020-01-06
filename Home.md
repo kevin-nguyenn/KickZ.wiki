@@ -3,3 +3,4 @@ Welcome to the Kickzz wiki!
 ## Design Docs
 * [Schema](https://github.com/kevin-nguyenn/FullStackProject/wiki/Schema)
 * [Sample State](https://github.com/kevin-nguyenn/FullStackProject/wiki/Sample-State)
+* [Backend Routes](https://github.com/kevin-nguyenn/FullStackProject/wiki/Backend-Routes)
