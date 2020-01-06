@@ -19,6 +19,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/shoes`
   * ShoeIndex
     * ShowIndexItem
+* `/search`
+  * SearchResultIndex/ShoeIndex
+    * ShoeIndexItem
 * `/users/userId`
   * Profile
   * ShoeIndex
