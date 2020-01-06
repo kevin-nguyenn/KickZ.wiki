@@ -16,3 +16,13 @@
 * `DELETE /api/session/:id`
   * Sign Out
 ### `items`
+* `GET /api/items`
+  * Shows all relevant items 
+* `GET /api/items/:id`
+  * Shows a items page
+* `POST /api/items/:id`
+  * Creates an item
+* `PATCH /api/items/:id`
+  * Updates an item
+* `DELETE /api/items/:id`
+  * Removes an item
