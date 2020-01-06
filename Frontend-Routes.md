@@ -16,7 +16,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * SessionForm
 * `/signup`
   * SessionForm
+* `/shoes`
+  * ShoeIndex
+    * ShowIndexItem
 * `/users/userId`
   * Profile
-* `/items/:ticker`
-  * ItemShow
+  * ShoeIndex
+    * ShowIndexItem
